@@ -1,0 +1,6 @@
+{
+  "name": "strathmore-virtual-oral-interview-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A static Vercel-ready prototype for virtual oral admission interviews."
+}

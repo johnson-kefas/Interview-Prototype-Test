@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Strathmore Virtual Oral Interview Prototype</title>
+  <meta name="description" content="A Vercel-ready prototype for virtual oral admissions interviews." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <button class="brand" id="homeButton" aria-label="Go home">
+      <span class="crest">SU</span>
+      <span>
+        <strong>Virtual Oral Interview</strong>
+        <small>Admissions prototype</small>
+      </span>
+    </button>
+    <nav class="nav-actions">
+      <button class="ghost" id="adminJump">Admin</button>
+      <button class="ghost" id="applicantJump">Applicant</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span id="themeIcon">☾</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="app" class="shell"></main>
+
+  <template id="toastTemplate">
+    <div class="toast" role="status"></div>
+  </template>
+
+  <div id="toastRegion" class="toast-region" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
